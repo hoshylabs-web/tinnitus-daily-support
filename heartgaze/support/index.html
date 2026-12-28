@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeartGaze Support</title>
+<meta name="description" content="HeartGaze (心語) support by HOSHY LABS: contact, how to use, and safety notes.">
+<style>
+:root{color-scheme:light dark;--bg:#FDFBF2;--ink:#0B2545;--muted:#4A5568;--line:#D0D5DD;--link:#003BD1}
+@media(prefers-color-scheme:dark){:root{--bg:#121417;--ink:#ECEFF4;--muted:#A0AEC0;--line:#2D3748;--link:#8AB4FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Noto Sans",sans-serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+.bar{max-width:720px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:800;letter-spacing:.02em}
+label{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted)}
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px}
+main{max-width:720px;margin:auto;padding:8px 20px 64px}
+h1{font-size:28px;line-height:1.3;margin:24px 0 4px}
+h2{font-size:20px;line-height:1.4;margin-top:32px}
+.date{color:var(--muted);margin-top:0}
+a{color:var(--link)}
+article[dir=rtl]{text-align:right}
+article+article{border-top:1px solid var(--line);margin-top:48px}
+.js article{display:none}.js article.on{display:block;border:0;margin:0}
+footer{max-width:720px;margin:auto;padding:0 20px 40px;color:var(--muted);font-size:14px}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<header><div class="bar"><span class="brand">HOSHY LABS｜ホシーラボ</span>
+<label><span id="lab">Language</span><select id="lang">
+<option value="en">English</option>
+<option value="zh-Hans">简体中文</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="ja">日本語</option>
+<option value="es">Español</option>
+<option value="pt-BR">Português (Brasil)</option>
+<option value="ru">Русский</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="ko">한국어</option>
+<option value="vi">Tiếng Việt</option>
+<option value="ar">العربية</option>
+<option value="id">Bahasa Indonesia</option>
+<option value="th">ไทย</option>
+<option value="it">Italiano</option>
+</select></label></div></header>
+<main>
+<article lang="en" data-title="HeartGaze Support" data-label="Language">
+<h1>HeartGaze Support</h1>
+<p>This is an everyday communication tool: choose with your eyes, touch or a switch, and the device speaks.</p>
+<h2>Contact</h2>
+<p>Questions or feedback: write to <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Please include your device model, iOS / iPadOS version and the app language. Please do not send conversation content, recordings or identity documents.</p>
+<h2>Quick start</h2>
+<ul>
+<li>Mount the iPad in landscape, 45–55 cm from the face, with the center of the screen level with the eyes or slightly higher. Looking down is harder to detect.</li>
+<li>No built-in eye tracking or tracker: choose "Auto scan + switch" with camera blink, or "Look left / right".</li>
+<li>Spelling: choose a letter group, then a letter. Use "Words" to finish a word quickly.</li>
+<li>The bottom row is for family: hold for half a second, then release. Looking at it selects nothing, so the eyes can rest there. Closing the eyes for about 1.5 s also pauses or resumes (camera on).</li>
+<li>Consider turning on iPad Settings → Accessibility → Guided Access to avoid leaving the app by accident.</li>
+</ul>
+<h2>Safety</h2>
+<ul>
+<li>There is no emergency call function. It does not phone, message or notify anyone. If something is urgent, make a phone call or get someone nearby.</li>
+<li>Selections can be wrong, and the device can run out of power or have no sound. Double-check important things and keep another way to communicate.</li>
+<li>It does not replace having someone with you. Children should use it with someone present.</li>
+<li>Do not record or import anyone else's voice unless they also agree.</li>
+</ul>
+<h2>Privacy</h2>
+<p>Data stays on this device. The developer does not receive it. <a href="../privacy/#en">HeartGaze Privacy Policy</a></p>
+</article>
+
+<article lang="zh-Hans" data-title="心语 HeartGaze 客服与使用说明" data-label="语言">
+<h1>心语 HeartGaze 客服与使用说明</h1>
+<p>这是日常沟通工具：用眼睛、触摸或开关选择，再由设备读出来。</p>
+<h2>联系我们</h2>
+<p>有问题或建议，请发邮件到 <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>，并附上设备型号、iOS / iPadOS 版本和 App 语言。请不要发送对话内容、录音或身份证件。</p>
+<h2>快速开始</h2>
+<ul>
+<li>iPad 横放固定在支架，距离脸 45–55 厘米，画面中心和眼睛同高或略高。往下看会比较难选。</li>
+<li>没有内置眼控或眼动仪：选“扫描＋开关”并开启前置镜头眨眼，或选“二分选择”。</li>
+<li>拼字：先选拼音字母组、再选字母。声调可以省略，按“选字”挑字词。</li>
+<li>下面一排是家属用的：按住半秒再松开。眼睛看着不会选到，可以放心休息。长闭眼约 1.5 秒也能暂停或继续（需开摄像头）。</li>
+<li>建议开启 iPad「设置 → 辅助功能 → 引导式访问」，避免不小心离开 App。</li>
+</ul>
+<h2>安全</h2>
+<ul>
+<li>没有紧急呼叫功能，不会打电话、发信息或通知任何人。急事请直接打电话或找身边的人。</li>
+<li>选取可能出错，设备也可能没电或没声音。重要的事请再确认一次，并准备其他沟通方法。</li>
+<li>不能代替有人在旁陪伴。儿童使用时请有人陪同。</li>
+<li>请勿录下或导入其他人的声音，除非对方也同意。</li>
+</ul>
+<h2>隐私</h2>
+<p>数据只存在这台设备，开发者收不到。<a href="../privacy/#zh-Hans">心语 HeartGaze 隐私政策</a></p>
+</article>
+
+<article lang="zh-Hant" data-title="心語 HeartGaze 客服與使用說明" data-label="語言">
+<h1>心語 HeartGaze 客服與使用說明</h1>
+<p>這是日常溝通工具：用眼睛、觸控或開關選擇，再由裝置唸出來。</p>
+<h2>聯絡我們</h2>
+<p>有問題或建議，請寫信到 <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>，並附上裝置型號、iOS / iPadOS 版本和 App 語言。請不要寄出對話內容、錄音或身分證件。</p>
+<h2>快速開始</h2>
+<ul>
+<li>iPad 橫放固定在支架，距離臉 45–55 公分，畫面中心和眼睛同高或略高。往下看會比較難選。</li>
+<li>沒有內建眼控或眼動儀：選「掃描＋開關」並開啟前鏡頭眨眼，或選「二分選擇」。</li>
+<li>拼字：先選字母或注音組、再選符號。中文聲調可以省略，按「選字」挑字詞。</li>
+<li>下面一排是家屬用的：按住半秒再放開。眼睛看著不會選到，可以放心休息。長閉眼約 1.5 秒也能暫停或繼續（需開鏡頭）。</li>
+<li>建議開啟 iPad「設定 → 輔助使用 → 引導使用模式」，避免不小心離開 App。</li>
+</ul>
+<h2>安全</h2>
+<ul>
+<li>沒有緊急呼叫功能，不會打電話、傳訊息或通知任何人。急事請直接打電話或找身邊的人。</li>
+<li>選取可能出錯，裝置也可能沒電或沒聲音。重要的事請再確認一次，並準備其他溝通方法。</li>
+<li>不能代替有人在旁陪伴。兒童使用時請有人陪同。</li>
+<li>請勿錄下或匯入其他人的聲音，除非對方也同意。</li>
+</ul>
+<h2>隱私</h2>
+<p>資料只存在這台裝置，開發者收不到。<a href="../privacy/#zh-Hant">心語 HeartGaze 隱私權政策</a></p>
+</article>
+
+<article lang="ja" data-title="HeartGaze サポート" data-label="言語">
+<h1>HeartGaze サポート</h1>
+<p>日常のコミュニケーションツールです。目、タッチ、スイッチで選ぶと端末が読み上げます。</p>
+<h2>お問い合わせ</h2>
+<p>ご質問やご意見は <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a> までお送りください。端末の機種、iOS / iPadOS のバージョン、アプリの言語をお書き添えください。会話の内容、録音、身分証明書は送らないでください。</p>
+<h2>はじめに</h2>
+<ul>
+<li>iPad を横向きでスタンドに固定し、顔から 45–55 cm、画面の中心が目と同じか少し高い位置に置きます。下を見る動きは判定しにくくなります。</li>
+<li>内蔵の視線トラッキングや装置がない場合：「自動スキャン＋スイッチ」とカメラのまばたき、または「左右選択」を選びます。</li>
+<li>文字入力：行を選んでから文字を選びます。漢字変換はありませんが、読み上げはひらがなで問題ありません。</li>
+<li>いちばん下の列はご家族用です。0.5 秒押してから離します。見ていても選ばれないので、目を休められます。約 1.5 秒目を閉じても一時停止・再開できます（カメラ使用時）。</li>
+<li>iPad の「設定 → アクセシビリティ → アクセスガイド」をオンにすると、うっかりアプリを離れるのを防げます。</li>
+</ul>
+<h2>安全</h2>
+<ul>
+<li>緊急通報機能はありません。電話、メッセージ、通知は一切行いません。急ぎのときは直接電話するか、近くの人を呼んでください。</li>
+<li>選択を誤ったり、電池切れや無音になったりすることがあります。大切なことはもう一度確認し、別の伝え方も用意してください。</li>
+<li>そばに人がいることの代わりにはなりません。お子さまは誰かと一緒に使ってください。</li>
+<li>ほかの人の声は、相手の同意なしに録音や読み込みをしないでください。</li>
+</ul>
+<h2>プライバシー</h2>
+<p>データはこの端末だけに保存され、開発者には届きません。<a href="../privacy/#ja">HeartGaze プライバシーポリシー</a></p>
+</article>
+
+<article lang="es" data-title="Soporte de HeartGaze" data-label="Idioma">
+<h1>Soporte de HeartGaze</h1>
+<p>Es una herramienta de comunicación cotidiana: elige con los ojos, el tacto o un pulsador y el dispositivo habla.</p>
+<h2>Contacto</h2>
+<p>Preguntas o comentarios: escriba a <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Indique el modelo de su dispositivo, la versión de iOS / iPadOS y el idioma de la app. No envíe el contenido de conversaciones, grabaciones ni documentos de identidad.</p>
+<h2>Inicio rápido</h2>
+<ul>
+<li>Fije el iPad en horizontal, a 45–55 cm de la cara, con el centro de la pantalla a la altura de los ojos o un poco más arriba. Mirar hacia abajo se detecta peor.</li>
+<li>Sin seguimiento ocular ni dispositivo: elige «Barrido + pulsador» con parpadeo de cámara, o «Mirar izquierda / derecha».</li>
+<li>Escribir: elige un grupo de letras y luego la letra. Usa «Palabras» para terminar una palabra rápido.</li>
+<li>La fila de abajo es para la familia: mantenga medio segundo y suelte. Mirarla no selecciona nada, así que los ojos pueden descansar ahí. Cerrar los ojos 1,5 s también pausa o reanuda (con la cámara).</li>
+<li>Conviene activar en el iPad Ajustes → Accesibilidad → Acceso guiado para no salir de la app sin querer.</li>
+</ul>
+<h2>Seguridad</h2>
+<ul>
+<li>No tiene llamada de emergencia. No llama, no envía mensajes ni avisa a nadie. Si es urgente, llama por teléfono o busca a alguien cercano.</li>
+<li>La selección puede fallar y el dispositivo puede quedarse sin batería o sin sonido. Confirma lo importante y ten otra forma de comunicarte.</li>
+<li>No sustituye la compañía de otra persona. Los niños deben usarla acompañados.</li>
+<li>No grabes ni importes la voz de otras personas sin su consentimiento.</li>
+</ul>
+<h2>Privacidad</h2>
+<p>Los datos se quedan en este dispositivo. El desarrollador no los recibe. <a href="../privacy/#es">Política de privacidad de HeartGaze</a></p>
+</article>
+
+<article lang="pt-BR" data-title="Suporte do HeartGaze" data-label="Idioma">
+<h1>Suporte do HeartGaze</h1>
+<p>É uma ferramenta de comunicação do dia a dia: escolha com os olhos, o toque ou um acionador e o aparelho fala.</p>
+<h2>Contato</h2>
+<p>Dúvidas ou sugestões: escreva para <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Informe o modelo do aparelho, a versão do iOS / iPadOS e o idioma do app. Não envie o conteúdo de conversas, gravações nem documentos de identidade.</p>
+<h2>Início rápido</h2>
+<ul>
+<li>Fixe o iPad na horizontal, a 45–55 cm do rosto, com o centro da tela na altura dos olhos ou um pouco acima. Olhar para baixo é mais difícil de detectar.</li>
+<li>Sem rastreamento ocular nem rastreador: escolha "Varredura + acionador" com piscada da câmera, ou "Olhar esquerda / direita".</li>
+<li>Escrever: escolha um grupo de letras e depois a letra. Use "Palavras" para terminar uma palavra rápido.</li>
+<li>A fila de baixo é para a família: segure meio segundo e solte. Olhar para ela não seleciona nada, então os olhos podem descansar ali. Fechar os olhos por 1,5 s também pausa ou retoma (com a câmera).</li>
+<li>Vale ativar Ajustes do iPad → Acessibilidade → Acesso Guiado para não sair do app sem querer.</li>
+</ul>
+<h2>Segurança</h2>
+<ul>
+<li>Não há chamada de emergência. O app não liga, não envia mensagens e não avisa ninguém. Se for urgente, telefone ou chame alguém por perto.</li>
+<li>A seleção pode falhar e o aparelho pode ficar sem bateria ou sem som. Confirme o que for importante e tenha outra forma de se comunicar.</li>
+<li>Não substitui a companhia de alguém. Crianças devem usar acompanhadas.</li>
+<li>Não grave nem importe a voz de outras pessoas sem o consentimento delas.</li>
+</ul>
+<h2>Privacidade</h2>
+<p>Os dados ficam neste aparelho. O desenvolvedor não os recebe. <a href="../privacy/#pt-BR">Política de Privacidade do HeartGaze</a></p>
+</article>
+
+<article lang="ru" data-title="Поддержка HeartGaze" data-label="Язык">
+<h1>Поддержка HeartGaze</h1>
+<p>Это средство повседневного общения: выбирайте глазами, касанием или кнопкой, и устройство говорит.</p>
+<h2>Связь с нами</h2>
+<p>Вопросы и отзывы присылайте на <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Укажите модель устройства, версию iOS / iPadOS и язык приложения. Не присылайте содержание разговоров, записи и документы, удостоверяющие личность.</p>
+<h2>Быстрый старт</h2>
+<ul>
+<li>Закрепите iPad горизонтально в 45–55 см от лица, центр экрана — на уровне глаз или чуть выше. Взгляд вниз распознаётся хуже.</li>
+<li>Нет отслеживания взгляда: выберите «Автосканирование + кнопка» с морганием или направление взгляда.</li>
+<li>Набор: выберите группу букв, затем букву. «Слова» помогут быстро закончить слово.</li>
+<li>Нижний ряд — для близких: удерживайте полсекунды и отпустите. Взгляд на него ничего не выбирает, глаза могут там отдыхать. Закрыть глаза на 1,5 с — тоже пауза или продолжение (с камерой).</li>
+<li>Рекомендуем включить Настройки → Универсальный доступ → Гид-доступ, чтобы случайно не выйти из приложения.</li>
+</ul>
+<h2>Безопасность</h2>
+<ul>
+<li>Функции экстренного вызова нет. Приложение не звонит, не отправляет сообщений и никого не уведомляет. В срочном случае позвоните сами или позовите кого-нибудь рядом.</li>
+<li>Выбор может быть ошибочным, а устройство — разрядиться или остаться без звука. Важное переспросите и имейте другой способ общения.</li>
+<li>Не заменяет присутствия человека рядом. Детям следует пользоваться приложением вместе с кем-то.</li>
+<li>Не записывайте и не импортируйте голоса других людей без их согласия.</li>
+</ul>
+<h2>Конфиденциальность</h2>
+<p>Данные остаются на этом устройстве. Разработчик их не получает. <a href="../privacy/#ru">Политика конфиденциальности HeartGaze</a></p>
+</article>
+
+<article lang="de" data-title="HeartGaze – Support" data-label="Sprache">
+<h1>HeartGaze – Support</h1>
+<p>Ein Werkzeug für die alltägliche Kommunikation: mit Augen, Berührung oder Taster auswählen, das Gerät spricht.</p>
+<h2>Kontakt</h2>
+<p>Fragen oder Feedback: Schreiben Sie an <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Bitte nennen Sie Ihr Gerätemodell, die iOS / iPadOS-Version und die Sprache der App. Bitte senden Sie keine Gesprächsinhalte, Aufnahmen oder Ausweisdokumente.</p>
+<h2>Schnellstart</h2>
+<ul>
+<li>iPad im Querformat befestigen, 45–55 cm vom Gesicht, Bildschirmmitte auf Augenhöhe oder etwas darüber. Der Blick nach unten wird schlechter erkannt.</li>
+<li>Ohne Augensteuerung oder Tracker: „Scannen + Taster“ mit Kamera-Blinzeln oder „Links / rechts sehen“ wählen.</li>
+<li>Schreiben: Buchstabengruppe wählen, dann den Buchstaben. Mit „Wörter“ ein Wort schnell ergänzen.</li>
+<li>Die unterste Reihe ist für die Familie: eine halbe Sekunde halten, dann loslassen. Hinsehen wählt nichts aus, die Augen können dort ruhen. Etwa 1,5 s Augen schließen pausiert oder setzt fort (mit Kamera).</li>
+<li>Am besten in den iPad-Einstellungen → Bedienungshilfen → Geführter Zugriff einschalten, damit die App nicht versehentlich verlassen wird.</li>
+</ul>
+<h2>Sicherheit</h2>
+<ul>
+<li>Es gibt keine Notruffunktion. Die App ruft niemanden an, sendet keine Nachrichten und benachrichtigt niemanden. Bei Dringendem bitte selbst telefonieren oder jemanden in der Nähe holen.</li>
+<li>Die Auswahl kann falsch sein, der Akku leer oder der Ton aus. Wichtiges bitte noch einmal bestätigen und eine andere Möglichkeit zur Kommunikation bereithalten.</li>
+<li>Die App ersetzt keine Person an deiner Seite. Kinder sollten sie nur in Begleitung nutzen.</li>
+<li>Nimm keine Stimmen anderer Personen auf und importiere sie nicht, außer sie stimmen zu.</li>
+</ul>
+<h2>Datenschutz</h2>
+<p>Daten bleiben auf diesem Gerät. Der Entwickler erhält sie nicht. <a href="../privacy/#de">Datenschutzerklärung von HeartGaze</a></p>
+</article>
+
+<article lang="fr" data-title="Assistance HeartGaze" data-label="Langue">
+<h1>Assistance HeartGaze</h1>
+<p>C'est un outil de communication quotidienne : choisissez avec les yeux, le toucher ou un contacteur, et l'appareil parle.</p>
+<h2>Contact</h2>
+<p>Questions ou suggestions : écrivez à <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Indiquez le modèle de votre appareil, la version d’iOS / iPadOS et la langue de l’app. N’envoyez ni contenu de conversation, ni enregistrement, ni pièce d’identité.</p>
+<h2>Démarrage rapide</h2>
+<ul>
+<li>Fixez l’iPad en paysage, à 45–55 cm du visage, le centre de l’écran à hauteur des yeux ou un peu plus haut. Le regard vers le bas est plus difficile à détecter.</li>
+<li>Sans suivi oculaire ni oculomètre : choisissez « Défilement + contacteur » avec le clignement caméra, ou « Regarder gauche / droite ».</li>
+<li>Écrire : choisissez un groupe de lettres, puis la lettre. « Mots » termine un mot rapidement.</li>
+<li>La rangée du bas est pour la famille : maintenez une demi-seconde puis relâchez. La regarder ne sélectionne rien, les yeux peuvent s’y reposer. Fermer les yeux 1,5 s met aussi en pause ou reprend (caméra active).</li>
+<li>Pensez à activer Réglages de l'iPad → Accessibilité → Accès guidé pour éviter de quitter l'app par erreur.</li>
+</ul>
+<h2>Sécurité</h2>
+<ul>
+<li>Il n'y a pas d'appel d'urgence. L'app n'appelle, n'écrit et ne prévient personne. En cas d'urgence, téléphonez ou cherchez quelqu'un à proximité.</li>
+<li>Une sélection peut être erronée, et l'appareil peut manquer de batterie ou de son. Vérifiez ce qui est important et gardez un autre moyen de communiquer.</li>
+<li>Il ne remplace pas une présence à vos côtés. Les enfants doivent être accompagnés.</li>
+<li>N'enregistrez pas et n'importez pas la voix d'autres personnes sans leur accord.</li>
+</ul>
+<h2>Confidentialité</h2>
+<p>Les données restent sur cet appareil. Le développeur ne les reçoit pas. <a href="../privacy/#fr">Politique de confidentialité de HeartGaze</a></p>
+</article>
+
+<article lang="ko" data-title="HeartGaze 고객 지원" data-label="언어">
+<h1>HeartGaze 고객 지원</h1>
+<p>일상 의사소통 도구입니다. 눈, 터치 또는 스위치로 고르면 기기가 읽어 줍니다.</p>
+<h2>문의</h2>
+<p>문의나 의견은 <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>로 보내 주세요. 기기 모델, iOS / iPadOS 버전, 앱 언어를 함께 적어 주세요. 대화 내용, 녹음, 신분증은 보내지 마세요.</p>
+<h2>빠른 시작</h2>
+<ul>
+<li>iPad를 가로로 거치대에 고정하고 얼굴에서 45–55cm, 화면 중심이 눈높이와 같거나 조금 높게 둡니다. 아래를 보는 동작은 인식하기 어렵습니다.</li>
+<li>내장 시선 추적이나 장치가 없으면 "자동 스캔＋스위치"와 카메라 깜빡임, 또는 "좌우 선택"을 고르세요.</li>
+<li>글자 입력: 자음·모음 묶음을 고른 뒤 글자를 고르면 음절이 자동으로 조합됩니다.</li>
+<li>맨 아래 줄은 가족용입니다. 0.5초 누른 뒤 떼세요. 바라봐도 선택되지 않으니 눈을 쉬어도 됩니다. 약 1.5초 눈을 감아도 멈추거나 다시 시작합니다(카메라 사용 시).</li>
+<li>iPad 설정 → 손쉬운 사용 → 사용법 유도를 켜면 실수로 앱을 벗어나는 것을 막을 수 있습니다.</li>
+</ul>
+<h2>안전</h2>
+<ul>
+<li>긴급 호출 기능이 없습니다. 전화, 메시지, 알림을 보내지 않습니다. 급한 일은 직접 전화하거나 가까운 사람을 부르세요.</li>
+<li>선택이 잘못되거나 배터리가 없거나 소리가 나지 않을 수 있습니다. 중요한 일은 다시 확인하고 다른 의사소통 방법도 준비하세요.</li>
+<li>곁에 사람이 있는 것을 대신할 수 없습니다. 어린이는 다른 사람과 함께 사용하세요.</li>
+<li>다른 사람의 목소리는 상대가 동의하지 않는 한 녹음하거나 가져오지 마세요.</li>
+</ul>
+<h2>개인정보</h2>
+<p>데이터는 이 기기에만 저장되며 개발자에게 전달되지 않습니다. <a href="../privacy/#ko">HeartGaze 개인정보 처리방침</a></p>
+</article>
+
+<article lang="vi" data-title="Hỗ trợ HeartGaze" data-label="Ngôn ngữ">
+<h1>Hỗ trợ HeartGaze</h1>
+<p>Đây là công cụ giao tiếp hằng ngày: chọn bằng mắt, chạm hoặc công tắc, thiết bị sẽ nói.</p>
+<h2>Liên hệ</h2>
+<p>Câu hỏi hoặc góp ý: hãy viết thư đến <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Vui lòng ghi kiểu máy, phiên bản iOS / iPadOS và ngôn ngữ của ứng dụng. Xin đừng gửi nội dung trò chuyện, bản ghi âm hay giấy tờ tùy thân.</p>
+<h2>Bắt đầu nhanh</h2>
+<ul>
+<li>Gắn iPad nằm ngang, cách mặt 45–55 cm, tâm màn hình ngang hoặc hơi cao hơn mắt. Nhìn xuống sẽ khó nhận diện hơn.</li>
+<li>Không có theo dõi mắt: chọn "Quét tự động + công tắc" với chớp mắt, hoặc hướng nhìn.</li>
+<li>Ghép chữ: chọn nhóm chữ, rồi chọn chữ; chọn dấu thanh sau nguyên âm. Dùng "Từ" để hoàn thành từ nhanh hơn.</li>
+<li>Hàng dưới cùng dành cho người nhà: nhấn giữ nửa giây rồi thả. Nhìn vào đó không chọn gì, nên mắt có thể nghỉ ở đó. Nhắm mắt khoảng 1,5 giây cũng tạm dừng hoặc tiếp tục (khi bật máy ảnh).</li>
+<li>Nên bật Cài đặt → Trợ năng → Truy cập được hướng dẫn (Guided Access) để tránh thoát ứng dụng do nhầm lẫn.</li>
+</ul>
+<h2>An toàn</h2>
+<ul>
+<li>Không có chức năng gọi khẩn cấp. Ứng dụng không gọi điện, nhắn tin hay báo cho ai. Việc gấp hãy tự gọi điện hoặc tìm người ở gần.</li>
+<li>Việc chọn có thể sai, thiết bị có thể hết pin hoặc mất tiếng. Hãy xác nhận lại điều quan trọng và chuẩn bị cách giao tiếp khác.</li>
+<li>Không thay thế được việc có người ở bên. Trẻ em nên dùng khi có người đi cùng.</li>
+<li>Không ghi hoặc nhập giọng của người khác nếu họ chưa đồng ý.</li>
+</ul>
+<h2>Quyền riêng tư</h2>
+<p>Dữ liệu chỉ ở trên thiết bị này. Nhà phát triển không nhận được. <a href="../privacy/#vi">Chính sách quyền riêng tư của HeartGaze</a></p>
+</article>
+
+<article lang="ar" dir="rtl" data-title="دعم HeartGaze" data-label="اللغة">
+<h1>دعم HeartGaze</h1>
+<p>هذه أداة للتواصل اليومي: اختر بالعين أو اللمس أو المفتاح فيتكلم الجهاز.</p>
+<h2>التواصل</h2>
+<p>للأسئلة أو الملاحظات: راسلنا على <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. يُرجى ذكر طراز الجهاز وإصدار iOS / iPadOS ولغة التطبيق. يُرجى عدم إرسال محتوى المحادثات أو التسجيلات أو وثائق الهوية.</p>
+<h2>بدء سريع</h2>
+<ul>
+<li>ثبّت جهاز iPad أفقيًا على بعد 45–55 سم من الوجه، ومركز الشاشة بمستوى العينين أو أعلى قليلًا. النظر إلى الأسفل أصعب في الالتقاط.</li>
+<li>بدون تتبع العين أو جهاز تتبع: اختر «المسح + مفتاح» مع رمشة الكاميرا، أو «النظر يسارًا / يمينًا».</li>
+<li>الكتابة: اختر مجموعة حروف ثم الحرف. استخدم «كلمات» لإكمال الكلمة بسرعة.</li>
+<li>الصف السفلي للعائلة: اضغط نصف ثانية ثم ارفع إصبعك. النظر إليه لا يختار شيئًا، فيمكن للعينين أن ترتاحا هناك. إغماض العينين نحو 1.5 ثانية يوقف أو يستأنف أيضًا (مع الكاميرا).</li>
+<li>يُستحسن تشغيل إعدادات iPad ← تسهيلات الاستخدام ← الوصول الموجّه لتجنّب الخروج من التطبيق دون قصد.</li>
+</ul>
+<h2>الأمان</h2>
+<ul>
+<li>لا توجد خاصية اتصال طارئ. لا يتصل التطبيق ولا يرسل رسائل ولا يبلّغ أحداً. عند الحاجة العاجلة اتصل بالهاتف أو اطلب شخصاً قريباً.</li>
+<li>قد يخطئ الاختيار، وقد تنفد البطارية أو ينقطع الصوت. أكّد الأمور المهمة مرة أخرى وجهّز وسيلة تواصل أخرى.</li>
+<li>لا يغني عن وجود شخص بجانبك. ينبغي أن يستخدمه الأطفال برفقة شخص.</li>
+<li>لا تسجّل صوت أي شخص آخر ولا تستورده إلا بموافقته.</li>
+</ul>
+<h2>الخصوصية</h2>
+<p>تبقى البيانات على هذا الجهاز ولا تصل إلى المطوّر. <a href="../privacy/#ar">سياسة الخصوصية لتطبيق HeartGaze</a></p>
+</article>
+
+<article lang="id" data-title="Dukungan HeartGaze" data-label="Bahasa">
+<h1>Dukungan HeartGaze</h1>
+<p>Ini alat komunikasi sehari-hari: pilih dengan mata, sentuhan, atau tombol, lalu perangkat berbicara.</p>
+<h2>Kontak</h2>
+<p>Pertanyaan atau masukan: kirim email ke <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Sertakan model perangkat, versi iOS / iPadOS, dan bahasa aplikasi. Mohon jangan mengirim isi percakapan, rekaman, atau dokumen identitas.</p>
+<h2>Mulai cepat</h2>
+<ul>
+<li>Pasang iPad mendatar, 45–55 cm dari wajah, bagian tengah layar sejajar mata atau sedikit lebih tinggi. Pandangan ke bawah lebih sulit dideteksi.</li>
+<li>Tidak ada pelacakan mata: pilih "Pindai otomatis + sakelar" dengan kedipan, atau arah pandang.</li>
+<li>Mengeja: pilih kelompok huruf, lalu hurufnya. Pakai "Kata" untuk melengkapi kata dengan cepat.</li>
+<li>Baris paling bawah untuk keluarga: tahan setengah detik lalu lepaskan. Melihatnya tidak memilih apa pun, jadi mata bisa beristirahat di sana. Memejamkan mata sekitar 1,5 detik juga menjeda atau melanjutkan (kamera aktif).</li>
+<li>Pertimbangkan mengaktifkan Pengaturan → Aksesibilitas → Akses Terpandu agar tidak keluar dari aplikasi tanpa sengaja.</li>
+</ul>
+<h2>Keamanan</h2>
+<ul>
+<li>Tidak ada fungsi panggilan darurat. Aplikasi tidak menelepon, mengirim pesan, atau memberi tahu siapa pun. Jika mendesak, teleponlah sendiri atau panggil orang di dekat Anda.</li>
+<li>Pilihan bisa keliru, dan perangkat bisa kehabisan baterai atau tidak bersuara. Pastikan lagi hal penting dan siapkan cara komunikasi lain.</li>
+<li>Tidak menggantikan kehadiran seseorang di samping Anda. Anak-anak sebaiknya didampingi.</li>
+<li>Jangan merekam atau mengimpor suara orang lain tanpa izin mereka.</li>
+</ul>
+<h2>Privasi</h2>
+<p>Data tetap di perangkat ini. Pengembang tidak menerimanya. <a href="../privacy/#id">Kebijakan Privasi HeartGaze</a></p>
+</article>
+
+<article lang="th" data-title="ฝ่ายช่วยเหลือ HeartGaze" data-label="ภาษา">
+<h1>ฝ่ายช่วยเหลือ HeartGaze</h1>
+<p>นี่คือเครื่องมือสื่อสารในชีวิตประจำวัน เลือกด้วยสายตา การแตะ หรือสวิตช์ แล้วเครื่องจะพูดให้</p>
+<h2>ติดต่อเรา</h2>
+<p>หากมีคำถามหรือข้อเสนอแนะ โปรดเขียนถึง <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a> พร้อมแจ้งรุ่นอุปกรณ์ เวอร์ชัน iOS / iPadOS และภาษาของแอป โปรดอย่าส่งเนื้อหาการสนทนา ไฟล์เสียงที่บันทึก หรือเอกสารยืนยันตัวตน</p>
+<h2>เริ่มใช้งาน</h2>
+<ul>
+<li>ตั้ง iPad แนวนอน ห่างจากใบหน้า 45–55 ซม. ให้กลางจออยู่ระดับสายตาหรือสูงกว่าเล็กน้อย การมองลงล่างตรวจจับได้ยากกว่า</li>
+<li>หากไม่มีการติดตามดวงตา: เลือก "สแกนอัตโนมัติ + สวิตช์" ด้วยการกะพริบตา หรือใช้ทิศทางการมอง</li>
+<li>สะกดคำ: เลือกกลุ่มตัวอักษร แล้วเลือกตัวอักษร สระ และวรรณยุกต์</li>
+<li>แถวล่างสุดสำหรับครอบครัว: กดค้างครึ่งวินาทีแล้วปล่อย มองแล้วไม่ถูกเลือก จึงพักสายตาตรงนั้นได้ หลับตาประมาณ 1.5 วินาทีก็หยุดหรือทำต่อได้ (เมื่อเปิดกล้อง)</li>
+<li>ควรเปิด การตั้งค่า → การช่วยการเข้าถึง → Guided Access เพื่อป้องกันการออกจากแอปโดยไม่ตั้งใจ</li>
+</ul>
+<h2>ความปลอดภัย</h2>
+<ul>
+<li>ไม่มีฟังก์ชันโทรฉุกเฉิน แอปไม่โทร ไม่ส่งข้อความ และไม่แจ้งใคร หากมีเรื่องด่วนโปรดโทรเองหรือเรียกคนใกล้ตัว</li>
+<li>การเลือกอาจผิดพลาด เครื่องอาจแบตหมดหรือไม่มีเสียง เรื่องสำคัญโปรดยืนยันอีกครั้งและเตรียมวิธีสื่อสารอื่นไว้ด้วย</li>
+<li>ใช้แทนการมีคนอยู่ข้าง ๆ ไม่ได้ เด็กควรใช้โดยมีคนอยู่ด้วย</li>
+<li>อย่าอัดหรือนำเข้าเสียงของผู้อื่น เว้นแต่เขายินยอม</li>
+</ul>
+<h2>ความเป็นส่วนตัว</h2>
+<p>ข้อมูลอยู่ในเครื่องนี้เท่านั้น ผู้พัฒนาไม่ได้รับ <a href="../privacy/#th">นโยบายความเป็นส่วนตัวของ HeartGaze</a></p>
+</article>
+
+<article lang="it" data-title="Assistenza per HeartGaze" data-label="Lingua">
+<h1>Assistenza per HeartGaze</h1>
+<p>È uno strumento di comunicazione quotidiana: scegli con gli occhi, il tocco o un sensore e il dispositivo parla.</p>
+<h2>Contatti</h2>
+<p>Domande o suggerimenti: scriva a <a href="mailto:hoshylabs@gmail.com?subject=HeartGaze">hoshylabs@gmail.com</a>. Indichi il modello del dispositivo, la versione di iOS / iPadOS e la lingua dell’app. Non invii contenuti delle conversazioni, registrazioni o documenti d’identità.</p>
+<h2>Guida rapida</h2>
+<ul>
+<li>Fissi l’iPad in orizzontale a 45–55 cm dal viso, con il centro dello schermo all’altezza degli occhi o poco più su. Lo sguardo verso il basso si rileva peggio.</li>
+<li>Senza controllo oculare: scegli «Scansione automatica + sensore» con le ciglia, oppure la direzione dello sguardo.</li>
+<li>Per scrivere: scegli un gruppo di lettere, poi una lettera. Usa «Parole» per completare più in fretta.</li>
+<li>La fila in basso è per la famiglia: tenga premuto mezzo secondo e rilasci. Guardarla non seleziona nulla, quindi gli occhi possono riposare lì. Chiudere gli occhi per circa 1,5 s mette in pausa o riprende (con fotocamera).</li>
+<li>Valuta di attivare Impostazioni → Accessibilità → Accesso Guidato per evitare di uscire dall'app per sbaglio.</li>
+</ul>
+<h2>Sicurezza</h2>
+<ul>
+<li>Non c'è una chiamata di emergenza. L'app non telefona, non invia messaggi e non avvisa nessuno. Se è urgente, telefona o chiama qualcuno vicino.</li>
+<li>La selezione può essere errata e il dispositivo può restare senza batteria o senza audio. Ricontrolla le cose importanti e tieni pronto un altro modo di comunicare.</li>
+<li>Non sostituisce la presenza di qualcuno accanto. I bambini devono usarla accompagnati.</li>
+<li>Non registrare né importare la voce di altre persone senza il loro consenso.</li>
+</ul>
+<h2>Privacy</h2>
+<p>I dati restano su questo dispositivo. Lo sviluppatore non li riceve. <a href="../privacy/#it">Informativa sulla privacy di HeartGaze</a></p>
+</article>
+</main>
+<script>
+{
+  const sel = document.getElementById('lang'), arts = [...document.querySelectorAll('article')];
+  const codes = arts.map(a => a.lang);
+  // 依網址 #語言、上次選的語言、瀏覽器語言的順序挑；都沒有就用英文
+  function pick(raw) {
+    const l = (raw || '').toLowerCase().replace('_', '-');
+    if (!l) return null;
+    const exact = codes.find(c => c.toLowerCase() === l);
+    if (exact) return exact;
+    if (l.startsWith('zh') || l.startsWith('yue')) return /hans|-cn|-sg/.test(l) && !/hant/.test(l) ? 'zh-Hans' : 'zh-Hant';
+    const base = l.split('-')[0];
+    if (base === 'pt') return 'pt-BR';
+    if (base === 'in') return 'id';
+    return codes.includes(base) ? base : null;
+  }
+  function show(c) {
+    arts.forEach(a => a.classList.toggle('on', a.lang === c));
+    const a = arts.find(x => x.lang === c);
+    sel.value = c;
+    document.documentElement.lang = c;
+    document.documentElement.dir = a.dir || 'ltr';
+    document.title = a.dataset.title;
+    document.getElementById('lab').textContent = a.dataset.label;
+  }
+  let saved = null;
+  try { saved = localStorage.getItem('hg_support_lang'); } catch (e) {}
+  const first = pick(location.hash.slice(1)) || pick(saved) || (navigator.languages || [navigator.language]).map(pick).find(Boolean) || 'en';
+  show(first);
+  sel.addEventListener('change', () => {
+    show(sel.value);
+    try { localStorage.setItem('hg_support_lang', sel.value); } catch (e) {}
+    history.replaceState(null, '', '#' + sel.value);
+  });
+  addEventListener('hashchange', () => { const c = pick(location.hash.slice(1)); if (c) show(c); });
+}
+</script>
+</body>
+</html>
